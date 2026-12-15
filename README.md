@@ -1,6 +1,6 @@
 # Supplementary Materials for JBHI-00621-2026
 
-This repository hosts the supplementary materials for the accepted IEEE Journal of Biomedical and Health Informatics paper:
+This repository hosts the supplementary materials for the published IEEE Journal of Biomedical and Health Informatics paper:
 
 **A Generative Multi-modal Deep Learning Framework for Non-invasive Prediction of Ki-67 Expression in Papillary Thyroid Microcarcinoma Using Preoperative Ultrasound**
 
@@ -16,7 +16,9 @@ The supplementary document is provided here as an external online resource to ke
 
 ## Citation
 
-If you use or refer to these supplementary materials, please cite the corresponding JBHI article. The full citation and DOI will be updated after online publication.
+If you use or refer to these supplementary materials, please cite the corresponding JBHI article:
+
+> Junbo Wen, Liyuan Ma, Yongshuai Li, Yu Xia, and Jianwen Luo. "A Generative Multi-modal Deep Learning Framework for Non-invasive Prediction of Ki-67 Expression in Papillary Thyroid Microcarcinoma Using Preoperative Ultrasound." *IEEE Journal of Biomedical and Health Informatics*, 2026, pp. 1–11. https://doi.org/10.1109/JBHI.2026.3714034
 
 ```bibtex
 @article{wen2026ptmc_ki67_vuse,
@@ -24,7 +26,9 @@ If you use or refer to these supplementary materials, please cite the correspond
   author  = {Wen, Junbo and Ma, Liyuan and Li, Yongshuai and Xia, Yu and Luo, Jianwen},
   journal = {IEEE Journal of Biomedical and Health Informatics},
   year    = {2026},
-  note    = {Accepted}
+  pages   = {1--11},
+  doi     = {10.1109/JBHI.2026.3714034},
+  url     = {https://doi.org/10.1109/JBHI.2026.3714034}
 }
 ```
 
